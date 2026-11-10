@@ -26,4 +26,6 @@ OPTIONAL: search the base folder for any files with the name PairIP and delete a
 7. Use APKTool to recompile the folder into an APK.
 8. Move the patched APK into the folder with uber signer and my script and run the script, it will spit out the new patched APK.
 9. Either use adb and apktool to install it or transfer it over to your phone and install it.
+10. Either go to releases, find the version for the one you just patched, and download the data folder, or you can supply your own asset bundle related files, the app won't load without them.
+
 tada now mortys dont have fucked defense.
